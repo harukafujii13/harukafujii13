@@ -1,15 +1,16 @@
-<h1>Hi 👋, I'm Haruka</h1>
+# Hi 👋, I'm Haruka
 
-<h3>Full-Stack Developer (TypeScript / React / Next.js)</h3>
+**Full-Stack Developer (TypeScript / React / Next.js)** based in Vancouver, BC
 
-<h3>Tech</h3>
-<ul>
-  <li><strong>Core:</strong> TypeScript · React · Next.js · Node.js</li>
-  <li><strong>CS / Learning:</strong> Java · C++</li>
-</ul>
+Computer Studies student at Langara College with experience building e-commerce and internal web apps.
+Currently looking for a **2027 software developer co-op**.
 
-<h3>Links</h3>
-<ul>
-  <li>🌐 <a href="https://haruka-fujii.vercel.app/">Portfolio</a></li>
-  <li>💼 <a href="https://www.linkedin.com/in/hfujii13">LinkedIn</a></li>
-</ul>
+### Tech
+
+- **Core:** TypeScript · React · Next.js · Node.js
+- **Also learning:** Java · C++
+
+### Links
+
+- 🌐 [Portfolio](https://haruka-fujii.vercel.app/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/hfujii13)
